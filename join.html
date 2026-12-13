@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body dir="rtl">
+    <header id="header">
+      <img
+        src="https://techsexperts.com/library-site/images/logo.svg"
+        alt="library-logo"
+      />
+      <h1>مكتبة الحي</h1>
+      <p>اقرأ، استعير، واتعلّم معانا</p>
+      <nav>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="index.html#Available-Books">الكتب</a></li>
+          <li><a href="index.html#events">الفعاليات</a></li>
+          <li><a href="join.html">اشترك معنا</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+        <div>
+            <h2>استمارة الاشتراك</h2>
+            <form action="#" method="post">
+                <h3>بياناتك</h3>
+                <label for="name">الاسم بالكامل: </label>
+                <input type="text" name="name" id="name" placeholder="مثال: أحمد محمد" required>
+                <br><br>
+                <label for="mail">الإيميل: </label>
+                <input type="email" name="mail" id="mail" placeholder="name@example.com" required>
+                <br><br>
+                <label for="phone">رقم الموبايل: </label>
+                <input type="tel" name="phone" id="phone" placeholder="01xxxxxxxxx" required>
+                <br><br>
+                <label for="DOF">تاريخ الميلاد: </label>
+                <input type="date" name="DOF" id="DOF" placeholder="mm/dd/yyyy" >
+                <br><br>
+                <h3>نوع الاشتراك</h3>
+                <input type="radio" name="subscription" id="monthly">
+                <label for="monthly">شهري</label>
+                <input type="radio" name="subscription" id="yearly">
+                <label for="yearly">سنوي</label>
+
+                <h3>اهتماماتك</h3>
+                <input type="checkbox" name="novels" id="novels">
+                <label for="nvels">روايات </label>
+                <input type="checkbox" name="science" id="science">
+                <label for="science">علوم </label>
+                <input type="checkbox" name="history" id="history">
+                <label for="history">تاريخ </label>
+                <input type="checkbox" name="books" id="books">
+                <label for="books"> كتب أطفال</label>
+                <br><br>
+                <label for="branch">الفرع الأقرب ليك:</label>
+                <select name="nearest-branch" id="branch">
+                    <option selected>اختار الفرع</option>
+                    <option >الحى الأول</option>
+                    <option >الحى التاني</option>
+                    <option >وسط البلد</option>
+                </select>
+                <br><br>
+                <label for="notes">ملاحظات: </label>
+                <textarea name="notes" id="notes" cols="50" rows="5">
+                    لو عندك كتاب معين نفسك تجيبه اكتب هنا 
+                </textarea>
+                <br><br>
+                <button type="submit">اشترك دلوقتى</button>
+                <button type="reset">امسج البيانات</button>
+
+
+            </form>
+        </div>
+    </main>
+    <footer>
+        <p><a href="index.html">ارجع للصفحة الرئيسية</a></p>
+        <p><small>© 2026 مكتبة الحي. كل الحقوق محفوظة.</small></p>
+    </footer>
+  </body>
+</html>
