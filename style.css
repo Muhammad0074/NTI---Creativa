@@ -1,0 +1,39 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Edu VIC WA NT Hand", cursive;
+}
+.container{
+  width: 80%;
+  margin: auto;
+  padding: 50px;
+}
+.card{
+  text-align: center;
+  background-color: #8f1dfa;
+  width: 30%;
+  height: 50%;
+  margin: auto;
+  padding: 20px 10px;
+  border-radius: 10px;
+}
+.img-content{
+  width: 50%;
+  margin: auto;
+  padding-top: 10px;
+}
+img{
+  width: 100%;
+  border-radius:100%;
+}
+h3{
+  padding: 10px;
+}
+h6{
+  padding: 2px;
+}
+p{
+  padding: 20px 18px;
+}
+
