@@ -3,30 +3,221 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <title>Pizza Shop</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <div class="container">
-      <div class="card">
-        <div class="img-content">
+      <div class="main-box">
+        <!-- side-nav -->
+        <nav class="side-nav">
+          <ul>
+            <li>
+              <a href="#" class="active"
+                ><i class="fa-solid fa-book-open"></i></a>
+            </li>
+            <li>
+              <a href="#"><img src="imgs/Vector.png" alt="Profile" /></a>
+            </li>
+            <li>
+              <a href="#"><img src="imgs/Vector.png" alt="Wallet" /></a>
+            </li>
+            <li>
+              <a href="#"><img src="imgs/Vector.png" alt="Settings" /></a>
+            </li>
+            <li>
+              <a href="#"><img src="imgs/Vector.png" alt="Mail" /></a>
+            </li>
+            <li>
+              <a href="#"><img src="imgs/Vector.png" alt="Statistics" /></a>
+            </li>
+            <li>
+              <a href="#"><img src="imgs/Vector.png" alt="Chat" /></a>
+            </li>
+          </ul>
+        </nav>
+        <!-- /side-nav -->
 
-          <img src="imgs/png-transparent-amda-business-administration-identity-document-student-identity-card-business.png" alt="">
-        </div>
-          <div class="text">
-            <h3>Nahid HAssan</h3>
-            <h6>UI/UX Designer</h6>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Odit nisi culpa repudiandae ea ullam officiis neque tempora iusto, non optio obcaecati iure!</p>
+        <!-- main content -->
+        <main>
+          <div class="main-content-container">
+            <!-- search & welcome -->
+            <header class="header">
+              <div class="name-box">
+                <p>Hello John</p>
+                <h3>Welcome Back</h3>
+              </div>
+              <div class="search-box">
+                <img src="imgs/search.png" alt="" />
+                <input type="search" placeholder="Search" aria-label="Search" />
+              </div>
+            </header>
+            <!-- /search & welcome -->
+
+            <!-- hero section -->
+            <section class="hero">
+              <div class="hero-text">
+                <h1>Make Your First Order<br />and Get <span>50% Off</span></h1>
+                <p>
+                  In publishing and graphic design, Lorem ipsum is a placeholder
+                  text commonly used to demonstrate the visual form of a
+                  document or a typeface without.
+                </p>
+                <a href="#" class="btn">Order Now</a>
+              </div>
+            </section>
+            <!-- /hero section -->
+
+            <!-- menu section -->
+            <section class="menu">
+              <div class="menu-header">
+                <h2>Our Menu</h2>
+                <ul class="categories">
+                  <li>
+                    <a href="#">
+                      <img src="imgs/Group 2.png " alt="" /> Pizza
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#"
+                      ><img src="imgs/Group 2.png " alt="" /> Burger</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#"><img src="imgs/Group 2.png " alt="" /> Fries</a>
+                  </li>
+                  <li>
+                    <a href="#"><img src="imgs/Group 2.png" alt="" /> Pack</a>
+                  </li>
+                </ul>
+                <a href="#" class="see-all">See All</a>
+              </div>
+
+              <div class="cards">
+                <article class="card">
+                  <div class="card-text">
+                    <h3>
+                      Pizza <br />
+                      with Peperoni
+                    </h3>
+                    <p>14-20 minutes</p>
+                    <div class="card-footer">
+                      <span class="price">$12</span>
+                      <button
+                        type="button"
+                        class="add-btn"
+                        aria-label="Add Pizza with Peperoni"
+                      >
+                        +
+                      </button>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="card">
+                  <div class="card-text">
+                    <h3>
+                      Pizza <br />
+                      with Cheese
+                    </h3>
+                    <p>16-25 minutes</p>
+                    <div class="card-footer">
+                      <span class="price">$14</span>
+                      <button
+                        type="button"
+                        class="add-btn"
+                        aria-label="Add Pizza with Cheese"
+                      >
+                        +
+                      </button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </section>
+            <!-- /menu section -->
           </div>
+        </main>
+        <!-- /main content -->
       </div>
-      </div>
-    </div>
+
+      <!-- aside -->
+      <aside class="aside">
+        <div class="profile">
+          <div class="profile-info">
+            <img src="imgs/unsplash_WNoLnJo7tS8.png" alt="John Smith" />
+            <h3>John Smith</h3>
+          </div>
+          <button type="button" class="bell" aria-label="Notifications">
+            <i class="fa-regular fa-bell"></i>
+          </button>
+        </div>
+
+        <div class="payment-card">
+          <div class="card-top">
+            <span>Universal Card</span>
+            <img src="imgs/Ellipse 1.png" alt="" />
+            <img src="imgs/Ellipse 2.png" alt="" />
+          </div>
+          <p class="card-number">5214 4587 9658 1452</p>
+          <div class="card-bottom">
+            <span>John Smith</span>
+            <span>12/24</span>
+          </div>
+        </div>
+
+        <div class="order">
+          <div class="order-header">
+            <h2>Order Menu</h2>
+            <a href="#" class="see-all">See All</a>
+          </div>
+
+          <ul class="order-items">
+            <li class="order-item">
+              <img src="imgs/pngaaa 1.png" alt="Pizza with Mushrooms" />
+              <div class="order-info">
+                <h3>Pizza with Mushrooms</h3>
+                <p class="price">$12</p>
+              </div>
+              <div class="quantity">
+                <button type="button" aria-label="Decrease">−</button>
+                <span>01</span>
+                <button type="button" aria-label="Increase">+</button>
+              </div>
+            </li>
+            <li class="order-item">
+              <img src="imgs/pngaaa 1.png" alt="Meat with Potato" />
+              <div class="order-info">
+                <h3>Meat with Potato</h3>
+                <p class="price">$40</p>
+              </div>
+              <div class="quantity">
+                <button type="button" aria-label="Decrease">−</button>
+                <span>01</span>
+                <button type="button" aria-label="Increase">+</button>
+              </div>
+            </li>
+          </ul>
+
+          <div class="total">
+            <span class="text">Total Price</span>
+            <span class="price">$52.00</span>
+          </div>
+
+          <button type="button" class="checkout-btn">Checkout</button>
+        </div>
+      </aside>
+      <!-- /aside -->
     </div>
   </body>
 </html>
